@@ -43,18 +43,35 @@ footer[id] {
 
 /* Hero */
 .hero {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
     text-align: center;
     padding: 5.5rem 1.5rem;
-    background:
-            radial-gradient(
-                    circle,
-                    rgba(22, 17, 14, 0.25) 0%,
-                    rgba(22, 17, 14, 0.85) 85%,
-                    #16110e 100%
-            ),
-            url('/images/band-hero.jpg') center / cover no-repeat;
+    background: var(--bg);
 }
 
+.hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: url('/images/band-hero.jpg') center / cover no-repeat;
+    filter: saturate(0.55) sepia(0.15);
+}
+
+.hero::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: radial-gradient(
+            circle,
+            rgba(40, 27, 20, 0.35) 0%,
+            rgba(22, 17, 14, 0.85) 85%,
+            #16110e 100%
+    );
+}
 .hero-logo {
     display: block;
     max-width: 290px;
@@ -313,5 +330,25 @@ footer[id] {
         max-width: 240px;
         margin-left: auto;
         margin-right: auto;
+    }
+}
+
+.guest-band {
+    color: var(--accent);
+    text-decoration: none;
+}
+
+.guest-band:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 650px) {
+    .hero {
+        padding: 4rem 1.25rem;
+    }
+
+    main > .container {
+        padding-top: 2rem;
+        padding-bottom: 2rem;
     }
 }
