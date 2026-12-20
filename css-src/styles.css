@@ -84,6 +84,16 @@ footer[id] {
     margin-left: 0;
 }
 /* Buttons & Pills */
+.pill {
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    background: var(--surface);
+    border-radius: 99px;
+    color: var(--text);
+    text-decoration: none;
+    margin: 0.5rem 0.5rem 0 0;
+    font-size: 0.9rem;
+}
 .btn { display: inline-block; padding: 0.75rem 1.4rem; border-radius: 6px; font-weight: 700; text-decoration: none; cursor: pointer; border: none; }
 .btn-primary {
     background: var(--accent);
@@ -130,6 +140,8 @@ footer[id] {
     gap: 1.25rem;
     padding: 1.25rem;
     margin-bottom: 1rem;
+    background: var(--surface);
+    border-radius: 8px;
 }
 .show-date strong { display: block; color: var(--accent); font-size: 1.2rem; }
 .show-date span { font-size: 0.8rem; color: var(--muted); }
@@ -139,7 +151,7 @@ footer[id] {
 .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.5rem; margin-top: 2rem; }
 .media-card, .member-card { background: var(--surface); padding: 1.5rem; border-radius: 8px; }
 .video-placeholder { background: #0f0b09; padding: 3rem 1rem; text-align: center; border-radius: 6px; color: var(--accent); font-weight: 700; margin-bottom: 1rem; }
-.role { color: var(--accent-orange); font-weight: 600; display: block; margin-bottom: 0.5rem; }
+.role { color: var(--accent); font-weight: 600; display: block; margin-bottom: 0.5rem; }
 .projects, .bio-lead { color: var(--muted); }
 
 /* Footer */
